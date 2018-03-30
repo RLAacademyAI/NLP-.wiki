@@ -34,3 +34,5 @@
 * [Apache Lucene](http://lucene.apache.org/)
 * [Gate](https://gate.ac.uk/)
 * [Apache UIMA](https://uima.apache.org/)
+
+## Authors / Influencers
