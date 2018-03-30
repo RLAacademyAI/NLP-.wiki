@@ -3,7 +3,7 @@
 ## Courses 
 ***
 * [Sequence Models | Coursera](https://www.coursera.org/learn/nlp-sequence-models) 
-* [Stannford | CS 224N](https://www.youtube.com/playlist?list=PLqdrfNEc5QnuV9RwUAhoJcoQvu4Q46Lja)
+* [Stanford | CS 224N](https://www.youtube.com/playlist?list=PLqdrfNEc5QnuV9RwUAhoJcoQvu4Q46Lja)
 * [Deep Learing - Ian Goodfellow](https://drive.google.com/open?id=1f4ptFDrVB0Jd2hGa3OShMAWcg3JIm4Pi)
 
 ## Books 
